@@ -1,7 +1,7 @@
 <!-- header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Ebdaa%20Btawi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Web&descSize=18&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Ebdaa%20Btawi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Data%20Analysis%20%7C%20Machine%20Learning%20%7C%20Data%20Team%20Lead&descSize=17&descAlignY=60" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Data+Science+student+at+UQU;Data+Team+Lead+at+Computer+Club;I+turn+messy+data+into+stories;Building+ML+models+%26+websites;Currently+hunting+a+co-op+%F0%9F%9A%80" alt="typing animation" />

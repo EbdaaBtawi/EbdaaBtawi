@@ -10,7 +10,7 @@
 <br/>
 
 ![UQU](https://img.shields.io/badge/Umm_Al--Qura_University-College_of_Computing-7c3aed?style=for-the-badge)
-![Year](https://img.shields.io/badge/Year-2nd-ec4899?style=for-the-badge)
+![Year](https://img.shields.io/badge/Year-3rd-ec4899?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Open_to-Co--op_Training-22c55e?style=for-the-badge)
 
 </div>
@@ -41,8 +41,7 @@ class Ebdaa:
 | 🕋 | **SafePath** | ML model that predicts health risks for Hajj pilgrims |
 | 🔍 | **AI Trust Insights** | Dataset analysis on how people trust AI |
 | 🌐 | **RAIC Website** | Multi-page Flask website, built and deployed |
-| 🦉 | **UQU Ontology** | OWL 2 ontology of the College of Computing (Protégé) |
-| 🛰️ | **Safwa CubeSat** | Mission concept and proposal for a CubeSat competition |
+| 🛰️ | **RIMAL CubeSat** | Mission concept and proposal for a CubeSat competition |
 | 🎮 | **[Enlightened](https://layanyy7-uo.itch.io/enlightened)** | A game we made and published on itch.io |
 
 > Check the pinned repos above ⬆️ for the code and READMEs.

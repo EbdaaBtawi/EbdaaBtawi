@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Ebdaa%20Btawi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Web&descSize=18&descAlignY=60" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Data+Science+student+at+UQU;I+turn+messy+data+into+stories;Building+ML+models+%26+websites;Currently+hunting+a+co-op+%F0%9F%9A%80" alt="typing animation" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Data+Science+student+at+UQU;Data+Team+Lead+at+Computer+Club;I+turn+messy+data+into+stories;Building+ML+models+%26+websites;Currently+hunting+a+co-op+%F0%9F%9A%80" alt="typing animation" />
 </a>
 
 <br/>
@@ -48,6 +48,15 @@ class Ebdaa:
 
 ---
 
+## 🏆 Highlights
+
+- 👩‍💼 **Data Team Lead**, Computer Club (UQU), Scientific Committee
+- 🤝 **SDAIA ICAN Conference**, 3 workshops: Data Agents, AI-Powered Strategic Insights, GenAI Use Cases
+- 🤖 **3rd place**, GRC International Robotics Competition
+- 🧠 **KAUST Academy**, AI Specialization Program (first stage)
+
+---
+
 ## 🛠️ Toolbox
 
 <div align="center">
@@ -60,6 +69,8 @@ class Ebdaa:
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+`Data Warehousing` · `Data Visualization` · `Data Integration`
 
 </div>
 
@@ -93,18 +104,3 @@ class Ebdaa:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
 
 </div>
-
-<!--
-**EbdaaBtawi/EbdaaBtawi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->

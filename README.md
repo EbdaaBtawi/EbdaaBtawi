@@ -25,7 +25,7 @@ class Ebdaa:
         self.major      = "Data Science"
         self.university = "Umm Al-Qura University (UQU)"
         self.loves      = ["Machine Learning", "Data Visualization", "Space", "Robotics"]
-        self.building   = ["SafePath", "AI Trust Insights", "my portfolio"]
+        self.building   = ["Athar", "MI'YAR", "Muraqqam", "SafePath"]
         self.fuel       = "Coffee + deadlines ☕"
 
     def say_hi(self):
@@ -38,8 +38,11 @@ class Ebdaa:
 
 | | Project | What it is |
 |---|---|---|
-| 🕋 | **SafePath** | ML model that predicts health risks for Hajj pilgrims |
-| 🔍 | **AI Trust Insights** | Dataset analysis on how people trust AI |
+| 🧭 | **[Athar – Disability Funding Compass](https://github.com/EbdaaBtawi/athar-disability-funding-compass)** | Interactive Arabic dashboard for disability grant analysis and budget-allocation scenarios ([live demo](https://ebdaabtawi.github.io/athar-disability-funding-compass/dashboard/)) |
+| 🛡️ | **[MI'YAR](https://github.com/qo43/MIYAR)** | Arabic AI reliability & security testing platform for chatbots and LLMs (MSA + Saudi dialects) |
+| ✍️ | **[Muraqqam](https://github.com/EbdaaBtawi/muraqqam-arabic-punctuation)** | Arabic punctuation restoration with MARBERTv2 |
+| 🕋 | **[SafePath](https://github.com/EbdaaBtawi/safepath-ml)** | ML model that predicts health risks for Hajj pilgrims (Decision Tree, Random Forest, XGBoost) |
+| 🔍 | **[AI Trust Insights](https://github.com/EbdaaBtawi/AI-Trust-Insights)** | Analysis of user trust in AI-generated responses across 6 models |
 | 🌐 | **RAIC Website** | Multi-page Flask website, built and deployed |
 | 🛰️ | **RIMAL CubeSat** | Mission concept and proposal for a CubeSat competition |
 | 🎮 | **[Enlightened](https://layanyy7-uo.itch.io/enlightened)** | A game we made and published on itch.io |
@@ -51,6 +54,8 @@ class Ebdaa:
 ## 🏆 Highlights
 
 - 👩‍💼 **Data Team Lead**, Computer Club (UQU), Scientific Committee
+- 🧭 **Athar**, qualified for the second stage of a data analytics hackathon
+- 🛡️ **MI'YAR**, built for the IS CyberNext competition
 - 🤝 **SDAIA ICAN Conference**, 3 workshops: Data Agents, AI-Powered Strategic Insights, GenAI Use Cases
 - 🤖 **3rd place**, GRC International Robotics Competition
 - 🧠 **KAUST Academy**, AI Specialization Program (first stage)
@@ -64,13 +69,14 @@ class Ebdaa:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-`Data Warehousing` · `Data Visualization` · `Data Integration`
+`Data Warehousing` · `Data Visualization` · `Data Integration` · `Arabic NLP`
 
 </div>
 

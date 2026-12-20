@@ -41,6 +41,7 @@ class Ebdaa:
 | 🧭 | **[Athar – Disability Funding Compass](https://github.com/EbdaaBtawi/athar-disability-funding-compass)** | Interactive Arabic dashboard for disability grant analysis and budget-allocation scenarios ([live demo](https://ebdaabtawi.github.io/athar-disability-funding-compass/dashboard/)) |
 | 🛡️ | **[MI'YAR](https://github.com/qo43/MIYAR)** | Arabic AI reliability & security testing platform for chatbots and LLMs (MSA + Saudi dialects) |
 | ✍️ | **[Muraqqam](https://github.com/EbdaaBtawi/muraqqam-arabic-punctuation)** | Arabic punctuation restoration with MARBERTv2 |
+| ♻️ | **[SmartRecycle AI](https://github.com/EbdaaBtawi/smartrecycle-ai)** | Waste image classification (12 classes); EfficientNetB0 reaches 96.1% accuracy vs CNN, SVM, Random Forest and MLP |
 | 🕋 | **[SafePath](https://github.com/EbdaaBtawi/safepath-ml)** | ML model that predicts health risks for Hajj pilgrims (Decision Tree, Random Forest, XGBoost) |
 | 🔍 | **[AI Trust Insights](https://github.com/EbdaaBtawi/AI-Trust-Insights)** | Analysis of user trust in AI-generated responses across 6 models |
 | 🌐 | **RAIC Website** | Multi-page Flask website, built and deployed |

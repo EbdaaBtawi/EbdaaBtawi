@@ -43,7 +43,7 @@ class Ebdaa:
 | 🇸🇦 | **[Saudi Export Dashboard](https://github.com/EbdaaBtawi/saudi-export-dashboard-)** | Interactive Tableau dashboard of Saudi exports 2015–2024: products, markets and non-oil growth |
 | ✍️ | **[Muraqqam](https://github.com/EbdaaBtawi/muraqqam-arabic-punctuation)** | Arabic punctuation restoration with MARBERTv2 |
 | ♻️ | **[SmartRecycle AI](https://github.com/EbdaaBtawi/smartrecycle-ai)** | Waste image classification (12 classes); EfficientNetB0 reaches 96.1% accuracy vs CNN, SVM, Random Forest and MLP |
-| 🕋 | **[SafePath](https://github.com/EbdaaBtawi/safepath-ml)** | ML model that predicts health risks for Hajj pilgrims (Decision Tree, Random Forest, XGBoost) |
+| 🕋 | **[SafePath](https://github.com/EbdaaBtawi/safepath-ml)** | Hajj pilgrim health-risk pipeline: feature engineering, tree-based models and a Power BI dashboard (Data Analytics Bootcamp, UQU) |
 | 🔍 | **[AI Trust Insights](https://github.com/EbdaaBtawi/AI-Trust-Insights)** | Analysis of user trust in AI-generated responses across 6 models |
 | 🌐 | **RAIC Website** | Multi-page Flask website, built and deployed |
 | 🛰️ | **RIMAL CubeSat** | Mission concept and proposal for a CubeSat competition |
